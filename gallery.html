@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img class="logo" src="/img/LOGO.jpg" alt="The Teach Shares Logo">
+        <span class="logo-text">BTLED-ICT</span>
+    </header>
+
+    <nav>
+        <a class="nav-btn" href="classDirectory.html">Class Directory</a>
+        <a class="nav-btn" href="calendar.html">Calendar</a>
+        <a class="nav-btn" href="materials.html">Materials</a>
+        <a class="nav-btn clicked-btn" href="gallery.html">Gallery</a>
+        <a class="nav-btn" href="announcement.html">Announcements</a>
+    </nav>
+    
+    <h1>Gallery</h1>
+
+    <div class="gallery">
+        <div id="gallery"></div>
+    </div>
+
+    <script>
+        const gallery = document.getElementById("gallery"); 
+
+        for (let i = 1; i <= 25; i++){
+            const card = document.createElement("div");
+            card.classList.add("card");
+        
+
+        const img = document.createElement("img");
+        img.src = `img/gallery-${i}.jpeg`;
+        img.alt = `Gallery ${i}`;
+
+        card.appendChild(img);
+
+        gallery.appendChild(card);
+    }
+    </script>
+
+
+
+    
+    
+</body>
+</html>

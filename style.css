@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+
+body {
+    font-family: "Fredoka", sans-serif;
+    background-color: #004aad;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #277fba;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+}
+
+
+.logo {
+    width: 100px;
+    
+    padding-left: 40px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.logo-text {
+    font-size: 30px;
+    font-weight: 500;
+    color: white;
+}
+
+
+.intro-content {
+    text-align: center;
+}
+
+.intro-photo {
+    display: block;
+    margin: auto;
+    width: clamp(200px, 100%, 500px);
+    height: auto;
+    padding-bottom: 0px;
+    border: solid white 4px;
+    margin-bottom: 30px;
+}
+
+.btn-enter {
+    display: inline-block;
+    background-color: #277fba;
+    color: white;
+    padding: 10px 60px;
+    text-decoration: none;
+    border-radius: 20px;
+   
+}
+
+.nav-btn{
+      display: inline-block;
+    background-color: white;
+    color: black;
+    padding: 10px 60px;
+    text-decoration: none;
+    border-radius: 20px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+.clicked-btn{
+    background-color: #277fba;
+    color: white;
+}
+
+nav {
+    padding-left: 20px;
+}   
+
+table {
+  font-family: Arial, Helvetica, sans-serif;
+  border-collapse: collapse;
+  width: 80%;
+  margin: auto;
+}
+
+td, th {
+  border: 1px solid white;
+  padding: 8px;
+}
+
+
+th {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  text-align: left;
+  background-color: #ebebeb;
+  color: #1f467d;
+}
+
+td{
+    color: white;
+    background-color: whi;
+}
+
+
+#gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 20px;
+
+    max-width: 1200px;
+    margin: 0 auto;
+
+    background-color: white;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px; 
+}
+
+.view-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background-color: #4285F4; 
+    color: white;
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: background 0.3s;
+}
+
+.view-btn:hover {
+    background-color: #2a65c7; 
+}
+
+.announcement-card {
+    background-color: #0044ad;
+    color: white;
+    margin: auto;
+    width: 80%;
+}
+
+.announcement-container {
+    display: grid;
+    gap: 50px; 
+    padding: 30px;
+    margin: auto;
+    background-color: white;
+    border-radius: 20px;
+}
+
+.calendar {
+    margin: auto;
+}
